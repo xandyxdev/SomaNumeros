@@ -5,8 +5,9 @@ import java.util.Collections;
  class SomaNumeros {
      private List<Integer> listaNumeros = new ArrayList<>();
 
+
      public void adicionarNumero(int numero) {
-         this.listaNumeros.add(numero);
+             this.listaNumeros.add(numero);
      }
 
      public int calcularSoma() {
@@ -15,6 +16,8 @@ import java.util.Collections;
             for (Integer soma : this.listaNumeros) {
                 valorTotal += soma;
             }
+        } else {
+            System.out.println("Lista vazia");
         }
 
          return valorTotal;
@@ -25,6 +28,8 @@ import java.util.Collections;
          int maiorNumero= 0;
          if (!this.listaNumeros.isEmpty()) {
            maiorNumero = listaNumeros.get(listaNumeros.size() -1);
+         } else {
+             System.out.println("Lista vazia");
          }
 
          return maiorNumero;
@@ -35,13 +40,19 @@ import java.util.Collections;
          int menorNumero= 0;
          if (!this.listaNumeros.isEmpty()) {
              menorNumero = listaNumeros.get(0);
+         } else {
+             System.out.println("Lista vazia");
          }
 
          return menorNumero;
      }
 
      public void exibirNumeros() {
-         System.out.println(listaNumeros);
+         if (!this.listaNumeros.isEmpty()) {
+             System.out.println(listaNumeros);
+         } else {
+             System.out.println("Lista vazia");
+         }
      }
  }
 
